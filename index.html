@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Whitespace Remover</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-bg"></div>
+    <main class="shell" role="main" aria-labelledby="app-title">
+      <header class="header">
+        <h1 id="app-title" class="title">Whitespace Remover</h1>
+        <p class="tagline">
+          Paste your sentence. All whitespace including Chinese and English spaces will be removed.
+          The result is copied automatically.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="controls">
+          <label class="switch">
+            <input id="autoCopy" type="checkbox" checked />
+            <span class="slider" aria-hidden="true"></span>
+            <span class="switch-label">Auto copy on paste</span>
+          </label>
+
+          <div class="buttons">
+            <button id="btnPaste" class="btn" type="button" title="Read your clipboard and paste into the box">
+              Paste from clipboard
+            </button>
+            <button id="btnClear" class="btn" type="button">Clear</button>
+            <button id="btnCopy" class="btn" type="button">Copy result</button>
+          </div>
+        </div>
+
+        <div class="io">
+          <div class="io-col">
+            <label for="input" class="label">Input</label>
+            <textarea id="input" class="textarea" placeholder="Paste here or type..."></textarea>
+          </div>
+          <div class="io-col">
+            <label for="output" class="label">Result</label>
+            <textarea id="output" class="textarea" readonly placeholder="Result without whitespace appears here"></textarea>
+          </div>
+        </div>
+
+        <div class="stats" aria-live="polite" aria-atomic="true">
+          <span id="lenOriginal">Original 0</span>
+          <span id="lenRemoved">Removed 0</span>
+          <span id="lenResult">Result 0</span>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small>
+          Works offline. Clipboard functions require a user gesture and run on localhost or HTTPS.
+        </small>
+      </footer>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true">Copied</div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
