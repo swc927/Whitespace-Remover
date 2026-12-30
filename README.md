@@ -36,3 +36,7 @@ This strips all Unicode whitespace plus common zero width spacing characters. Fo
 
 Input: `今 日 天 气 很 好   Hello  world`  
 Output: `今天天气很好Helloworld`
+
+## Tool update
+
+Remove spacing without breaking joined emoji or script shaping.

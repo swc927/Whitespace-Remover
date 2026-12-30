@@ -14,8 +14,8 @@ const lenResult = document.getElementById('lenResult');
 function stripWhitespace(text) {
   // Remove all Unicode whitespace plus common zero-width separators
   // \p{White_Space} requires the u flag and modern browsers
-  // Also remove U+200B..U+200D and U+2060 explicitly
-  return text.replace(/[\p{White_Space}\u200B-\u200D\u2060]+/gu, '');
+  // Also remove U+200B and U+2060 explicitly
+  return text.replace(/[\p{White_Space}\u200B\u2060]+/gu, '');
 }
 
 function updateStats(original, result) {
